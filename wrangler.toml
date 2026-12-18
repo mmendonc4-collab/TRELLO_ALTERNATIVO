@@ -1,0 +1,6 @@
+name = "engflow-proposal"
+compatibility_date = "2026-12-17"
+pages_build_output_dir = "dist"
+
+# Defina o segredo GEMINI_API_KEY no painel da Cloudflare Pages ou via:
+# npx wrangler pages secret put GEMINI_API_KEY
